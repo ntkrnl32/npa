@@ -1,0 +1,122 @@
+{
+  "name": "test.iso",
+  "friendly_name": "Test ISO File",
+  "id": "TESTISO",
+  "description": "It is a random ISO I found found on the internet, used for testing purposes.",
+  "sha256": "80BAD170873C7A604C85DE4062325FD35F53CF8194C128C71D39A73D0AD1AF91",
+  "test.iso.part001": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part001",
+    "size": 26214400,
+    "sha256": "68FE91D5520BFDCFF0D25A48F7D9C781DA5C2A59309B242ED8C2709D59345257"
+  },
+  "test.iso.part002": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part002",
+    "size": 26214400,
+    "sha256": "4E6398D5B07BCCD93E15D13DA20A033EA35897BD3D06E28DB15DE2548C9E4E33"
+  },
+  "test.iso.part003": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part003",
+    "size": 26214400,
+    "sha256": "D8FD7EB60F7E6578429E9F8498909BCF6CDBE590B59B54C53EE3B449219EDBE0"
+  },
+  "test.iso.part004": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part004",
+    "size": 26214400,
+    "sha256": "870959D59A6FAD7BCFA362C69DB6A5B64E1B6D6D7779D77144BC04AA9499A898"
+  },
+  "test.iso.part005": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part005",
+    "size": 26214400,
+    "sha256": "D922FC1694C0357465AEC5807D15492858D08AAAAC990F9A9EC1DAF1636559B2"
+  },
+  "test.iso.part006": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part006",
+    "size": 26214400,
+    "sha256": "A27B77596B2C16E4BAF67BB0F3E8004830B8F463BBE2E0994969F711A116C5DD"
+  },
+  "test.iso.part007": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part007",
+    "size": 26214400,
+    "sha256": "6D7E4952CC3C00FEB7F9A840A6C260A426332E4A929E32ECE9C63927BE553030"
+  },
+  "test.iso.part008": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part008",
+    "size": 26214400,
+    "sha256": "24AB3217DD6F94B04E399E88FC149BC617EABF31440B9EF580DB0B493BFD7F15"
+  },
+  "test.iso.part009": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part009",
+    "size": 26214400,
+    "sha256": "1F874860C909308A954C91E7F37D025EC065CDD4570B409F2B45F7B163348C7A"
+  },
+  "test.iso.part010": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part010",
+    "size": 26214400,
+    "sha256": "B0378681E164F4BAFAC504C3A71ACFC7215DE26665B327340F27DB808A73BE84"
+  },
+  "test.iso.part011": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part011",
+    "size": 26214400,
+    "sha256": "AE4EE5C7C96F574DF3ABE6493916968D84EEE4E4741DE12C9B92FFD7E2FB7B2F"
+  },
+  "test.iso.part012": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part012",
+    "size": 26214400,
+    "sha256": "9D10E5FDC71CB1122D3DAEE1B5C5A05A635B7AF63A37B4D86836430BA49EF689"
+  },
+  "test.iso.part013": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part013",
+    "size": 26214400,
+    "sha256": "C86D60B4117C71A05A4E26D35B93C19818A874752CE4CA7C591296CA7A5CB7DE"
+  },
+  "test.iso.part014": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part014",
+    "size": 26214400,
+    "sha256": "5C0BD23649C83172CA1735197256C41ACA61A5CF2F3FE7E5C2461BCC5BF81346"
+  },
+  "test.iso.part015": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part015",
+    "size": 26214400,
+    "sha256": "1D207BE1F725988E9ED6D21A9DB49850F96A0EF2D3BC3DCFD44891FC290E69D4"
+  },
+  "test.iso.part016": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part016",
+    "size": 26214400,
+    "sha256": "7E0D5E7EDCF131D3D8D7F520C3FFFC28CA46AD182CF95A9A4CBF86B632E2345C"
+  },
+  "test.iso.part017": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part017",
+    "size": 26214400,
+    "sha256": "F49F50F697B969285C384307EA7D5622A28869EC342DB8CF24412E318B1E239F"
+  },
+  "test.iso.part018": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part018",
+    "size": 26214400,
+    "sha256": "3EF41315D318B396ECC530D7D7B6B13D1C7FCE2760106A2B90B786AAB80070EB"
+  },
+  "test.iso.part019": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part019",
+    "size": 26214400,
+    "sha256": "EEAC03B0713F3FDC70961A179D9FAD425286DCCBA73E036D1B8B045A674CA4B4"
+  },
+  "test.iso.part020": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part020",
+    "size": 26214400,
+    "sha256": "D25C89A2B0E53725E7A51FB542821273A673EFA620B9C240BBB8B4A611331AA1"
+  },
+  "test.iso.part021": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part021",
+    "size": 26214400,
+    "sha256": "E07AF292425A9932B458D525BC0CE81992F9C9D0F4407CB957EC6A990187DF2F"
+  },
+  "test.iso.part022": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part022",
+    "size": 26214400,
+    "sha256": "B781B05F6534B7E37E23A659F6672B3FF07035BE0C8B358EF8B9971A0836FDA1"
+  },
+  "test.iso.part023": {
+    "dl": "https://nicrozoft-product-assets.krnl32.win/TESTISO/test.iso.part023",
+    "size": 19353600,
+    "sha256": "C24B5F9BEF7A1537F33116BD306A174E249110739772E24BC4E38219AE1D1728"
+  }
+}
